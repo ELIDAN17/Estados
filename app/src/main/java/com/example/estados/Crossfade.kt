@@ -17,7 +17,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.style.LineHeightStyle
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-
+/*
 @Composable
 fun MyCrossfade(){
     var currentScreen by remember { mutableStateOf("Bienvenido") }
@@ -35,7 +35,6 @@ fun MyCrossfade(){
         }
     }
 }
-
 @Composable
 fun CasaScreen() {
     Column(modifier = Modifier.fillMaxSize().padding(30.dp).background(Color.Green),
@@ -44,7 +43,6 @@ fun CasaScreen() {
         Text("CASA SCREEN", color = Color.Black)
     }
 }
-
 @Composable
 fun BienvenidoScreen() {
     Column(modifier = Modifier.fillMaxSize().padding(30.dp).background(Color.Cyan),
@@ -58,4 +56,4 @@ fun BienvenidoScreen() {
 @Composable
 fun MyCrossfadePreview() {
     MyCrossfade()
-}
+}*/

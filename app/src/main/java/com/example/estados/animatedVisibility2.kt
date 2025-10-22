@@ -15,17 +15,28 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import androidx.compose.animation.AnimatedVisibility
 
 @Composable
-fun AnimatedVisibility(showView: View){
-            Box(modifier = Modifier.fillMaxSize().height(150.dp)
-                .background(Color.Red))
+fun AnimatedVisibility(modifier: Modifier = Modifier){
+    var showView by remember { mutableStateOf(true) }
+    Column(modifier = Modifier.fillMaxSize().background(Color.White),
+        horizontalAlignment = Alignment.CenterHorizontally) {
+        Spacer(Modifier.height(50.dp))
+        Button(onClick = { showView=!showView }){ if(showView) Text("Mostrar/Ocultar") }
+        Spacer(Modifier.height(50.dp))
+        AnimatedVisibility(showView) {
+            Box(
+                modifier = Modifier.fillMaxWidth().height(150.dp)
+                    .background(Color.Red)
+            )
+        }
+    }
 }
+
 
 @Preview(showBackground = true)
 @Composable
 fun AnimatedVisibilityPreview() {
-    AnimatedVisibility(
-        showView = TODO()
-    )
+
 }

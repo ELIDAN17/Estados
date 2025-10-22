@@ -47,7 +47,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent { EstadosTheme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { MyCrossfade()}
+                Scaffold(modifier = Modifier.fillMaxSize()) { FullAnimateAsState()}
             }
         }
     }

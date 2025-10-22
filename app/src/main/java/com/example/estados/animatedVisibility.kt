@@ -21,7 +21,7 @@ fun MyAnimatedVisibility(modifier: Modifier = Modifier){
     Column(modifier = Modifier.fillMaxSize().background(Color.White),
         horizontalAlignment = Alignment.CenterHorizontally) {
         Spacer(Modifier.height(50.dp))
-        Button(onClick = { showView=!showView }) { Text("Mostrar/Ocultar") }
+        Button(onClick = { showView=!showView }){ if(showView) Text("Mostrar/Ocultar") }
         Spacer(Modifier.height(50.dp))
         if(showView){
             Box(modifier = Modifier.fillMaxSize().height(150.dp)

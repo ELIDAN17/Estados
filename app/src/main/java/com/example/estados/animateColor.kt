@@ -23,7 +23,7 @@ import androidx.compose.ui.unit.dp
 
 
 @Composable
-fun fullAnimateAsState(modifier: Modifier = Modifier) {
+fun fullAnimatAsState(modifier: Modifier = Modifier) {
     var isSelected by remember { mutableStateOf(false) }
     val animatedColor by animateColorAsState(
         targetValue = if (isSelected) Color.Red else Color.Blue,
@@ -51,6 +51,6 @@ fun fullAnimateAsState(modifier: Modifier = Modifier) {
 // Preview para ver la función
 @Preview(showBackground = true)
 @Composable
-fun fullAnimateAsStatePreview() {
-    fullAnimateAsState()
+fun fullAnimatAsStatePreview() {
+    fullAnimatAsState()
 }

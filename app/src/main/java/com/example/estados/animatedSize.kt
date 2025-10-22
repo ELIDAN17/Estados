@@ -26,26 +26,17 @@ import androidx.compose.ui.unit.dp
 fun follAnimateAsState(modifier: Modifier = Modifier) {
     var isSelected by remember { mutableStateOf(false) }
     val animatedColor by animateColorAsState(
-        targetValue = if (isSelected) Color.Red else Color.Blue,
-        animationSpec = tween(durationMillis = 1000)
-    )
+        targetValue = if (isSelected) Color.Red else Color.Blue)
     val animatedSize by animateDpAsState(targetValue = if (isSelected)
     300.dp else 150.dp)
     Column(
         horizontalAlignment = Alignment.CenterHorizontally,
-        modifier = modifier.fillMaxSize()
-    ) {
+        modifier = modifier.fillMaxSize()) {
         Spacer(Modifier.height(32.dp))
-        Button(
-            onClick = { isSelected = !isSelected }
-        ) {
-            Text(text = if (isSelected) "Deseleccionar" else "Seleccionar")
-        }
+        Button(onClick = { isSelected = !isSelected }
+        ) { Text(text = if (isSelected) "Deseleccionar" else "Seleccionar") }
         Spacer(Modifier.height(32.dp))
-        Box(
-            modifier = Modifier
-                .size(150.dp)
-                .background(animatedColor)
+        Box(modifier = Modifier.size(animatedSize).background(animatedColor)
         )
     }
 }
