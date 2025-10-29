@@ -47,9 +47,12 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent { EstadosTheme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { FullAnimateAsState()}
+                Scaffold(modifier = Modifier.fillMaxSize()) {
+                    InfiniteTransition()
+                }
             }
         }
+
     }
 }
 
